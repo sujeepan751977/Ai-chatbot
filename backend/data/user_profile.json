@@ -1,1 +1,265 @@
-{"completedTasks": 0, "history": []}
+{
+    "completedTasks": 7,
+    "history": [
+        {
+            "timestamp": "2026-05-04T14:34:03.690980",
+            "intent": "add_task",
+            "message": "add task: prepare slides tomorrow"
+        },
+        {
+            "timestamp": "2026-05-04T14:34:23.886070",
+            "intent": "complete_task",
+            "message": "complete task: prepare slides"
+        },
+        {
+            "timestamp": "2026-05-04T14:34:27.337463",
+            "intent": "delete_task",
+            "message": "delete task: test task"
+        },
+        {
+            "timestamp": "2026-05-04T14:35:06.161874",
+            "intent": "view_tasks",
+            "message": "show my tasks"
+        },
+        {
+            "timestamp": "2026-05-04T14:35:13.563359",
+            "intent": "motivation",
+            "message": "i feel tired"
+        },
+        {
+            "timestamp": "2026-05-04T14:35:23.542197",
+            "intent": "suggestion",
+            "message": "suggest what to do next"
+        },
+        {
+            "timestamp": "2026-05-04T14:38:18.125982",
+            "intent": "suggestion",
+            "message": "suggest what to do next"
+        },
+        {
+            "timestamp": "2026-05-04T14:38:29.410895",
+            "intent": "unknown",
+            "message": "add task"
+        },
+        {
+            "timestamp": "2026-05-04T14:38:41.595666",
+            "intent": "unknown",
+            "message": "gym"
+        },
+        {
+            "timestamp": "2026-05-04T14:38:55.095331",
+            "intent": "productivity_report",
+            "message": "add task: submit expense report 2026-05-06 high priority"
+        },
+        {
+            "timestamp": "2026-05-04T14:40:26.987497",
+            "intent": "productivity_report",
+            "message": "daily report"
+        },
+        {
+            "timestamp": "2026-05-04T14:40:32.166008",
+            "intent": "suggestion",
+            "message": "suggest what to do next"
+        },
+        {
+            "timestamp": "2026-05-04T14:45:24.921367",
+            "intent": "productivity_report",
+            "message": "add task: submit expense report tomorrow high priority"
+        },
+        {
+            "timestamp": "2026-05-04T14:46:29.457194",
+            "intent": "add_task",
+            "message": "add task: submit expense report tomorrow high priority"
+        },
+        {
+            "timestamp": "2026-05-04T14:46:35.820655",
+            "intent": "productivity_report",
+            "message": "daily report"
+        },
+        {
+            "timestamp": "2026-05-04T14:48:23.201034",
+            "intent": "add_task",
+            "message": "add task: plan sprint demo tomorrow high priority"
+        },
+        {
+            "timestamp": "2026-05-04T14:53:35.050415",
+            "intent": "add_task",
+            "message": "add todo: buy groceries tomorrow high priority"
+        },
+        {
+            "timestamp": "2026-05-04T14:53:46.254198",
+            "intent": "view_tasks",
+            "message": "show my todo list"
+        },
+        {
+            "timestamp": "2026-05-04T14:53:56.081172",
+            "intent": "complete_task",
+            "message": "complete todo: buy groceries"
+        },
+        {
+            "timestamp": "2026-05-04T14:54:18.120930",
+            "intent": "delete_task",
+            "message": "delete todo: plan sprint demo"
+        },
+        {
+            "timestamp": "2026-05-04T15:29:08.997586",
+            "intent": "view_tasks",
+            "message": "show my todo list"
+        },
+        {
+            "timestamp": "2026-05-04T15:29:12.201971",
+            "intent": "productivity_report",
+            "message": "daily report"
+        },
+        {
+            "timestamp": "2026-05-04T15:56:34.305842",
+            "intent": "productivity_report",
+            "message": "daily report"
+        },
+        {
+            "timestamp": "2026-05-04T23:13:22.472222",
+            "intent": "add_task",
+            "message": "add todo: meet john next friday at 3pm high priority"
+        },
+        {
+            "timestamp": "2026-05-04T23:13:27.678706",
+            "intent": "view_tasks",
+            "message": "show my todo list"
+        },
+        {
+            "timestamp": "2026-05-04T23:15:44.827768",
+            "intent": "add_task",
+            "message": "add todo: meet john next friday at 3pm high priority"
+        },
+        {
+            "timestamp": "2026-05-04T23:15:54.776896",
+            "intent": "view_tasks",
+            "message": "show my todo list"
+        },
+        {
+            "timestamp": "2026-05-04T23:18:59.949007",
+            "intent": "add_task",
+            "message": "add todo: meet john next friday at 3pm high priority"
+        },
+        {
+            "timestamp": "2026-05-04T23:19:06.876776",
+            "intent": "view_tasks",
+            "message": "show my todo list"
+        },
+        {
+            "timestamp": "2026-05-04T23:19:35.313448",
+            "intent": "add_task",
+            "message": "add todo: meet john next friday at 3pm high priority"
+        },
+        {
+            "timestamp": "2026-05-04T23:19:38.728048",
+            "intent": "view_tasks",
+            "message": "show my todo list"
+        },
+        {
+            "timestamp": "2026-05-04T23:21:24.001980",
+            "intent": "add_task",
+            "message": "add task tomorow 5 am gym must"
+        },
+        {
+            "timestamp": "2026-05-04T23:22:43.262250",
+            "intent": "add_task",
+            "message": "add task may 5 ,  6 am , i have to go to gym, and its high"
+        },
+        {
+            "timestamp": "2026-05-04T23:23:29.489533",
+            "intent": "view_tasks",
+            "message": "show my todo list"
+        },
+        {
+            "timestamp": "2026-05-04T23:23:41.470628",
+            "intent": "focus_mode",
+            "message": "start focus mode for 25 minutes"
+        },
+        {
+            "timestamp": "2026-05-04T23:24:18.603316",
+            "intent": "unknown",
+            "message": "i need to study well, can you tell me how can i do this"
+        },
+        {
+            "timestamp": "2026-05-04T23:24:44.105946",
+            "intent": "unknown",
+            "message": "why you dont answer"
+        },
+        {
+            "timestamp": "2026-05-04T23:25:03.274699",
+            "intent": "unknown",
+            "message": "can i ask something"
+        },
+        {
+            "timestamp": "2026-05-04T23:25:15.413688",
+            "intent": "focus_mode",
+            "message": "start focus mode for 25 minutes"
+        },
+        {
+            "timestamp": "2026-05-04T23:25:31.152141",
+            "intent": "productivity_report",
+            "message": "daily report"
+        },
+        {
+            "timestamp": "2026-05-04T23:25:35.026832",
+            "intent": "add_task",
+            "message": "add todo: plan next sprint demo tomorrow high priority"
+        },
+        {
+            "timestamp": "2026-05-05T00:20:26.198161",
+            "intent": "add_task",
+            "message": "add todo: plan next sprint demo tomorrow high priority"
+        },
+        {
+            "timestamp": "2026-05-05T00:20:44.313032",
+            "intent": "deadline_risk",
+            "message": "deadline risk"
+        },
+        {
+            "timestamp": "2026-05-05T00:21:30.740526",
+            "intent": "decision",
+            "message": "should i study or work on project?"
+        },
+        {
+            "timestamp": "2026-05-05T00:21:44.463048",
+            "intent": "greeting",
+            "message": "hi"
+        },
+        {
+            "timestamp": "2026-05-05T00:22:07.768673",
+            "intent": "unknown",
+            "message": "can you alocate one week task"
+        },
+        {
+            "timestamp": "2026-05-05T00:22:20.786957",
+            "intent": "unknown",
+            "message": "shit"
+        },
+        {
+            "timestamp": "2026-05-05T00:22:27.056030",
+            "intent": "productivity_report",
+            "message": "weekly report"
+        },
+        {
+            "timestamp": "2026-05-05T00:22:31.385256",
+            "intent": "view_tasks",
+            "message": "show my todo list"
+        },
+        {
+            "timestamp": "2026-05-05T00:22:41.860730",
+            "intent": "add_task",
+            "message": "add todo: plan next sprint demo tomorrow high priority"
+        }
+    ],
+    "focusSessions": [
+        {
+            "startedAt": "2026-05-04T23:23:41.372080",
+            "minutes": 25
+        },
+        {
+            "startedAt": "2026-05-04T23:25:15.341833",
+            "minutes": 25
+        }
+    ]
+}

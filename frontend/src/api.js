@@ -26,3 +26,8 @@ export const getProfile = async () => {
     const response = await axios.get(`${API_BASE_URL}/profile`);
     return response.data;
 };
+
+export const getInsights = async () => {
+    const response = await axios.get(`${API_BASE_URL}/insights`);
+    return response.data;
+};
